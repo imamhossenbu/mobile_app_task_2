@@ -1,17 +1,28 @@
-# task_2
+<div align="center">
 
-A new Flutter project.
+<img src="docs/images/cover.webp" width="100%" alt="Phone Number List cover with a sample of its code">
 
-## Getting Started
+# Phone Number List
 
-This project is a starting point for a Flutter application.
+**A Flutter layout exercise with custom cards**
 
-A few resources to get you started if this is your first Flutter project:
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+</div>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## Features
+
+- Dark screen with rounded number cards
+- A reusable `buildCard` widget with number, label, edit and delete icons
+
+## Run locally
+
+```bash
+git clone https://github.com/imamhossenbu/mobile_app_task_2.git
+cd mobile_app_task_2
+flutter pub get
+flutter run
+```
